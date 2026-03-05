@@ -1,0 +1,23 @@
+{
+  "name": "artery",
+  "version": "1.0.0",
+  "description": "Interactive ASCII Art Animation Generator",
+  "main": "dist/cli.js",
+  "bin": {
+    "artery": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "test": "node dist/cli.js test-image.txt"
+  },
+  "keywords": ["ascii", "animation", "terminal", "art", "cli"],
+  "author": "GAMBLEG",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/node": "^25.3.3",
+    "sharp": "^0.34.5",
+    "typescript": "^5.9.3"
+  }
+}
